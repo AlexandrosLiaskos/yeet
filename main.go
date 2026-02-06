@@ -1,4 +1,5 @@
 // yeet — a TUI for uninstalling Windows apps via winget.
+// https://github.com/AlexandrosLiaskos/yeet
 package main
 
 import (

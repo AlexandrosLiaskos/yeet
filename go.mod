@@ -1,4 +1,4 @@
-module github.com/alexl/yeet
+module github.com/AlexandrosLiaskos/yeet
 
 go 1.25.7
 

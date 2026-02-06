@@ -2,7 +2,7 @@
 
 A terminal UI for uninstalling Windows apps. Built with [Go](https://go.dev) and [Charm](https://charm.sh).
 
-![yeet demo](https://raw.githubusercontent.com/YOUR_USERNAME/yeet/main/demo.gif)
+![yeet demo](https://raw.githubusercontent.com/AlexandrosLiaskos/yeet/main/demo.gif)
 
 ## Features
 
@@ -17,13 +17,13 @@ A terminal UI for uninstalling Windows apps. Built with [Go](https://go.dev) and
 ### From source
 
 ```
-go install github.com/YOUR_USERNAME/yeet@latest
+go install github.com/AlexandrosLiaskos/yeet@latest
 ```
 
 ### Manual
 
 ```
-git clone https://github.com/YOUR_USERNAME/yeet
+git clone https://github.com/AlexandrosLiaskos/yeet
 cd yeet
 go build -ldflags="-s -w" -o yeet.exe .
 ```
